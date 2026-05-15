@@ -1,0 +1,13 @@
+{
+  "name": "cham",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema web de Help Desk e gerenciamento de chamados de TI.",
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "db:migrate": "npm --prefix backend run prisma:migrate",
+    "db:seed": "npm --prefix backend run db:seed"
+  }
+}
